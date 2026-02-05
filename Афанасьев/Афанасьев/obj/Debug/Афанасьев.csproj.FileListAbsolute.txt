@@ -1,0 +1,10 @@
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.csproj.AssemblyReference.cache
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.Form1.resources
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.Properties.Resources.resources
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.csproj.GenerateResource.cache
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.csproj.CoreCompileInputs.cache
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\bin\Debug\Афанасьев.exe.config
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\bin\Debug\Афанасьев.exe
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\bin\Debug\Афанасьев.pdb
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.exe
+C:\Users\student405.IT\Desktop\Афанасьев\Афанасьев\obj\Debug\Афанасьев.pdb
